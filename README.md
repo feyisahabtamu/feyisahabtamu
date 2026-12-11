@@ -8,30 +8,30 @@ I enjoy combining mathematics, programming, and problem-solving to understand ho
 
 ### 🚀 What I'm Working On
 
-- 📊 **Machine Learning:** Learning and implementing regression, classification, feature engineering, and model evaluation using Scikit-learn.
+- 📊 **Machine Learning:** Implementing regression, classification, feature engineering, and model evaluation using Scikit-learn.
 - 🧠 **Deep Learning:** Exploring neural networks, model training, and optimization with PyTorch.
-- 💬 **Natural Language Processing:** Exploring NLP, Transformers, and pre-trained models using Hugging Face.
-- 🤖 **LLM Engineering:** Learning to build LLM-powered applications, prompt engineering, and Retrieval-Augmented Generation (RAG).
-- ⚙️ **Backend Development:** Exploring FastAPI to build and serve AI-powered applications.
+- 💬 **Natural Language Processing:** Learning NLP, Transformers, and pre-trained models using Hugging Face.
+- 🤖 **LLM Engineering:** Exploring LLM-powered applications, prompt engineering, and Retrieval-Augmented Generation (RAG).
+- ⚙️ **Backend Development:** Learning to build and serve AI applications using FastAPI.
 
 ### 🛠️ Technologies & Tools
 
-
-### 💻 Programming
+**💻 Programming**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-### 📊 Data Science & Machine Learning
+**📊 Data Science & Machine Learning**
+
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 
-### 🧠 Deep Learning & AI
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+**🧠 Deep Learning**
 
-### ⚙️ Development Tools
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+
+**⚙️ Development Tools**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
@@ -39,11 +39,20 @@ I enjoy combining mathematics, programming, and problem-solving to understand ho
 
 ### 📚 Currently Learning
 
-- Machine Learning algorithms and model evaluation
-- Deep Learning fundamentals with PyTorch
+- Deep Learning with PyTorch
 - Natural Language Processing and Transformers
-- Large Language Models and RAG systems
-- Building and deploying AI applications
+- Hugging Face ecosystem
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Backend development and AI deployment with FastAPI
+
+### 🚀 Featured Projects
+
+I'm building practical projects to strengthen my understanding of AI and Machine Learning.
+
+- **Student Score Prediction:** Applying regression techniques to predict exam scores using study hours.
+
+More projects coming as I continue learning and building.
 
 ### 🎯 My Goal
 
@@ -53,3 +62,5 @@ My goal is to become an AI Engineer capable of designing, building, and deployin
 
 I'm always interested in learning, collaborating, and connecting with developers and people passionate about technology and AI.
 
+- 💼 LinkedIn: [Feyisa Habtamu](https://www.linkedin.com/in/feyisa-habtamu-b1755b405/)
+- 💻 GitHub: [@feyisahabtamu](https://github.com/feyisahabtamu)
